@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Webpage Layout</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+    <header>
+        <center><h1>Welcome to My Midterm Exercises</h1></center>
+    </header>
+<style>
+    /* General Page Styling */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1b3022 0%, #2d4c39 50%, #1a2e22 100%);
+    color: #f4f1ea;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+header {
+    background-color: #122217;
+    padding: 30px 20px;
+    text-align: center;
+    border-bottom: 4px solid #6b8e23; /* Moss Green */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+header h1 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 2.4rem;
+    color: #d8e2dc;
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: #243e2c;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    border-bottom: 2px solid #4a6b53;
+}
+
+.navbar a {
+    text-decoration: none;
+}
+
+.navbar button {
+    font-size: 16px;
+    font-weight: 600;
+    background-color: #557a46; /* Forest Leaf Green */
+    color: #f4f1ea;
+    border: 2px solid #8fbc8f;
+    border-radius: 25px;
+    padding: 10px 22px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
+}
+
+.navbar button:hover {
+    background-color: #8fbc8f; /* Soft Sage */
+    color: #122217;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+}
+
+/* Main Content Layout */
+main {
+    max-width: 1000px;
+    width: 90%;
+    margin: 35px auto;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 25px;
+    flex: 1;
+}
+
+/* Left Sidebar: Exercise Titles */
+section {
+    background-color: rgba(24, 44, 31, 0.9);
+    padding: 25px;
+    border-radius: 12px;
+    border-left: 5px solid #8fbc8f;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+section h1 {
+    font-family: Georgia, serif;
+    color: #a3c9a8;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #4a6b53;
+    padding-bottom: 8px;
+}
+
+section h3 {
+    font-size: 1.05rem;
+    font-weight: 500;
+    color: #e6e2d6;
+    padding: 8px 10px;
+    margin-bottom: 6px;
+    background-color: rgba(255, 255, 255, 0.05);
+    border-radius: 6px;
+    transition: background 0.2s ease;
+}
+
+section h3:hover {
+    background-color: rgba(143, 188, 143, 0.2);
+}
+
+/* Right Content: Reflection */
+article {
+    background-color: #f4f1ea; /* Warm Parchment */
+    color: #2b2620; /* Earthy Bark Text */
+    padding: 30px;
+    border-radius: 12px;
+    border-top: 6px solid #6b4423; /* Wood Bark Brown */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.35);
+}
+
+article h1 {
+    font-family: Georgia, serif;
+    color: #1b3022;
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 18px;
+}
+
+article p {
+    font-size: 1.08rem;
+    text-align: justify;
+    line-height: 1.8;
+}
+
+/* Footer */
+footer {
+    background-color: #122217;
+    color: #b7c9bc;
+    text-align: center;
+    padding: 20px;
+    border-top: 3px solid #6b4423;
+    font-size: 0.95rem;
+}
+
+footer a {
+    color: #8fbc8f;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    text-decoration: underline;
+    color: #d8e2dc;
+}
+
+/* Responsive Layout for Mobile */
+@media (max-width: 768px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+<nav class- "navbar">
+    <a href="https://www.facebook.com/share/v/1FMbM91284/" target="_blank">
+        <button style="font-size: 20px; background-color: pink; color: purple; border-radius: 25px;"">Exercise 1</button>
+    </a>
+
+    <a href="index (2).html" target="_blank">
+        <button style="font-size: 20px; background-color: pink; color: purple; border-radius: 25px;">Exercise 2</button>
+    </a>
+
+   <a href="index (6).html" target="_blank">
+        <button style="font-size: 20px; background-color: pink; color: purple; border-radius: 25px;">Exercise 5</button>
+   </a>
+
+   <a href="index (7).html" target="_blank">
+        <button style="font-size: 20px; background-color: pink; color:purple; border-radius: 25px;">Exercise 6</button>
+   </a>
+
+    <a href="index (8).html" target="_blank">
+        <button style="font-size: 20px; background-color: pink; color: purple; border-radius: 25px;">Exercise 7</button>
+    </a>
+</nav>
+
+<main>
+    <section>
+    <div class="card" style="border: #243e25;">
+        <a href="https://www.facebook.com/share/v/18dJcqHB8a/">watch this →</a>
+    </div>
+    <div class="card" style="border: #2b3e24;">
+        <a href="index (2).html">Open File →</a>
+    </div>
+    <div class="card" style="border: #243e2c;">
+        <a href="index (6).html">Open File →</a>
+    </div>
+    <div class="card" style="border: #243e2c;">
+        <a href="index (7).html">Open File →</a>
+    </div>
+    <div class="card" style="border: #243e2c;">
+        <a href="index (8).html">Open File →</a>
+    </div>
+    </section>
+
+<article>
+    <h1 align="center">MY REFLECTION</h1>
+    <P>While doing my Midterm Exercise, I learned how to create and design a simple website using HTML and CSS. I gained knowledge about creating headings, paragraphs, links, buttons, and different web pages. I also learned how to apply colors, style text, and organize website content. Although I experienced some challenges while writing the codes, I did my best to complete each activity. This exercise helped me improve my coding skills, become more creative, and understand the importance of patience and practice in learning web development. Overall, it was a meaningful experience that gave me more confidence in creating my own website.</P>
+</article>
+
+</main>
+
+<footer>
+    Author: Mikaella R. Refamonte<br>
+    &copy: 2026 Copyright Reserved<br>
+    <a href="mikaellarefamonte@gmail.com">Contact me via Email</a>
+</footer>
+</body>
+</html>
